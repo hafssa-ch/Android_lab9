@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Gestion Étudiants</string>
+    <string name="add_etudiant">Ajouter un étudiant</string>
+    <string name="list_etudiant">Liste des étudiants</string>
+    <string name="nom">Nom :</string>
+    <string name="prenom">Prénom :</string>
+    <string name="ville">Ville :</string>
+    <string name="sexe">Genre :</string>
+    <string name="homme">Homme</string>
+    <string name="femme">Femme</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="modifier">Modifier</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+
+    <string name="nom_hint">nom</string>
+    <string name="prenom_hint">prenom</string>
+
+    <string name="ville_format">Ville: %s</string>
+    <string name="genre_format">Genre: %s</string>
+</resources>

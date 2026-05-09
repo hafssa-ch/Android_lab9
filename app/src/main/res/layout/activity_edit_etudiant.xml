@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".EditEtudiantActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nom"
+            style="@style/text" />
+
+        <EditText
+            android:id="@+id/nom"
+            style="@style/input"
+            android:inputType="textPersonName"
+            android:hint="@string/nom_hint" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/prenom"
+            style="@style/text" />
+
+        <EditText
+            android:id="@+id/prenom"
+            style="@style/input"
+            android:inputType="textPersonName"
+            android:hint="@string/prenom_hint" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ville"
+            style="@style/text" />
+
+        <Spinner
+            android:id="@+id/ville"
+            android:entries="@array/villes"
+            style="@style/input" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sexe"
+            style="@style/text" />
+
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/m"
+                android:text="@string/homme"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_marginEnd="20dp"
+                android:padding="12dp" />
+
+            <RadioButton
+                android:id="@+id/f"
+                android:text="@string/femme"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="12dp" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/update"
+            android:text="@string/modifier"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
